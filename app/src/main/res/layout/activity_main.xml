@@ -42,6 +42,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
+        android:gravity="center"
         >
 
 
@@ -69,5 +70,5 @@
         android:text="Esqueceu sua senha?"
         android:layout_margin="20dp"
         android:layout_gravity="center"
-        android:textColor="#2196F3"
+        android:textColor="#2196F3"/>
 </LinearLayout>
